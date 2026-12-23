@@ -1,4 +1,8 @@
 
+## Sản phẩm lập trình kéo thả (Codekitten)
+* **Tên bài:** Mini_Test
+* **Link sản phẩm trực tuyến:** [Mở dự án trên Codekitten]([https://codekitten.vn](https://codekitten.vn/projects/0aea6f27-59be-4df3-b364-9cfd3c3295be))
+
 # Quản lý học sinh & xếp loại
 
 Công cụ Python hỗ trợ giáo viên nhập thông tin học sinh, tính điểm trung bình, xếp loại học lực, tìm kiếm và thao tác CRUD (Thêm, Xem, Sửa, Xóa).
